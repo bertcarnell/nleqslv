@@ -4,8 +4,8 @@
 |---------------|
 | ![](logo.svg) |
 
-|                                                                                    _(Actions)                                                                                    |                                                           _(Code Coverage)                                                           |                                              _(Website)                                              |                                      _(CRAN Downloads)                                       |                                                  _(CRAN)                                                   |
-|:--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------:|:--------------------------------------------------------------------------------------------:|:----------------------------------------------------------------------------------------------------------:|
+| _(Actions) | _(Code Coverage) | _(Website) | _(CRAN Downloads) | _(CRAN) |
+|:--:|:--:|:--:|:--:|:--:|
 | [![R-CMD-check](https://github.com/bertcarnell/nleqslv/actions/workflows/R-CMD-check.yaml/badge.svg)](https://github.com/bertcarnell/nleqslv/actions/workflows/R-CMD-check.yaml) | [![Codecov test coverage](https://codecov.io/gh/bertcarnell/nleqslv/graph/badge.svg)](https://app.codecov.io/gh/bertcarnell/nleqslv) | [![](https://img.shields.io/badge/pkgdown-nleqslv-blue.svg)](https://bertcarnell.github.io/nleqslv/) | [![](https://cranlogs.r-pkg.org/badges/nleqslv)](https://cran.r-project.org/package=nleqslv) | [![CRAN status](https://www.r-pkg.org/badges/version/nleqslv)](https://cran.r-project.org/package=nleqslv) |
 
 Solve a system of nonlinear equations using a Broyden or a Newton method
@@ -22,12 +22,14 @@ You can install the released version of `nleqslv` from
 [CRAN](https://CRAN.R-project.org) with:
 
 ``` r
+
 install.packages("nleqslv")
 ```
 
 You can also install the development version of `lhs` from github with:
 
 ``` r
+
 if (!require(devtools)) install.packages("devtools")
 devtools::install_github("bertcarnell/nleqslv")
 ```
@@ -38,6 +40,7 @@ Start with a function to find solutions for: High-degree polynomial
 system from Kearfott (1987).
 
 ``` r
+
 require(nleqslv)
 ```
 
@@ -46,6 +49,7 @@ require(nleqslv)
 ```
 
 ``` r
+
 hdp <- function(x) {
   stopifnot(length(x) == 3)
   f <- numeric(3)
@@ -83,6 +87,7 @@ sln <- nleqslv(c(0.2, 0.3, 0.7), hdp, control=list(trace=1))
 ```
 
 ``` r
+
 sln$x
 ```
 
@@ -94,6 +99,7 @@ Evaluate solutions from the same starting location using multiple
 methods and global strategies.
 
 ``` r
+
 testnslv(c(0.2, 0.3, 0.7), hdp)
 ```
 
@@ -122,6 +128,7 @@ testnslv(c(0.2, 0.3, 0.7), hdp)
 Search for multiple solutions from a variety of starting locations.
 
 ``` r
+
 set.seed(1245323)
 
 N <- 40
