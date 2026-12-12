@@ -1,5 +1,5 @@
 Package: nleqslv
-Version: 3.3.7
+Version: 3.4.0
 Title: Solve Systems of Nonlinear Equations
 Authors@R: 
     c(person(given = "Berend",
